@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Computers_And_Logic.Main/Computers_And_Logic.Main.csproj" />
+  <Project Path="Computers_And_Logic.Tests/Computers_And_Logic.Tests.csproj" />
+</Solution>
